@@ -1,4 +1,7 @@
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
 
 public class Telefoonboek {
   private HashMap<String, String> contacts = new HashMap<>();
@@ -59,6 +62,21 @@ public class Telefoonboek {
   public void toonContacts() {
     for (String naam : contacts.keySet()) {
       System.out.println(naam + ": " + contacts.get(naam) );
+    }
+  }
+
+  public void verwijderDubbeleNummers() {
+    ArrayList<String> gezien = new ArrayList<>();
+    Iterator it = contacts.entrySet().iterator();
+    while (it.hasNext()) {
+      Map.Entry pair = (Map.Entry)it.next();
+      String nummer = (String) pair.getValue();
+      if (gezien.contains(nummer)) {
+        it.remove();
+      }
+      else {
+        gezien.add(nummer);
+      }
     }
   }
 

@@ -7,7 +7,7 @@ public class TestTelefoonboek {
     System.out.println("nummer van Jan: " + telefoonboek.zoekTelefoonNummer("Jan"));
     System.out.println("nummer van Theo: " + telefoonboek.zoekTelefoonNummer("Theo"));
     System.out.println("*** Test: VoegToe");
-    telefoonboek.voegToe("Lars", "235");
+    telefoonboek.voegToe("Lars", "123");
     System.out.println(telefoonboek);
     System.out.println("*** Test: isGevonden");
     System.out.println("Zit Lars in mijn contacten? " + telefoonboek.isGevonden("Lars"));
@@ -17,6 +17,9 @@ public class TestTelefoonboek {
     System.out.println("*** Test alleNummers");
     telefoonboek.alleNummers();
     System.out.println("*** Test: toonContacts");
+    telefoonboek.toonContacts();
+    System.out.println("*** Test: verwijderDubbeleNummers");
+    telefoonboek.verwijderDubbeleNummers();
     telefoonboek.toonContacts();
   }
 }
